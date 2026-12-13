@@ -1,6 +1,6 @@
 # All AI providers
 
-**737 providers** · 9,159 model IDs · API URLs, env vars, and model names in one place.
+**738 providers** · 9,168 model IDs · API URLs, env vars, and model names in one place.
 
 Always confirm endpoints against official docs. To add or correct a provider so the pull request can auto-merge, see [docs/contributing.md](docs/contributing.md) (coding agents: [AGENTS.md](AGENTS.md)). Updated 2026-12-13.
 
@@ -409,7 +409,7 @@ print(client.chat.completions.create(
 | [Frontier labs](#frontier-labs) | 82 |
 | [Inference platforms](#inference-platforms) | 108 |
 | [Cloud and enterprise](#cloud-and-enterprise) | 61 |
-| [Gateways and routers](#gateways-and-routers) | 218 |
+| [Gateways and routers](#gateways-and-routers) | 219 |
 | [Aggregators](#aggregators) | 30 |
 | [OAuth and IDE](#oauth-and-ide) | 22 |
 | [Public endpoints](#public-endpoints) | 10 |
@@ -421,7 +421,7 @@ print(client.chat.completions.create(
 | [Specialized](#specialized) | 31 |
 | [Local and self-hosted](#local-and-self-hosted) | 43 |
 | Web cookie adapters (in data only) | 34 |
-| **Total** | **737** |
+| **Total** | **738** |
 
 Unofficial **web-cookie / browser-session** adapters (34) stay in `data/providers.json` so they do not clutter this page. List them with `python llm_lookup.py --category "Web Cookie"`.
 
@@ -921,6 +921,7 @@ One key, many upstream providers.
 | [Modelry](https://tokenaimodels.com) | `https://api.tokenaimodels.com/v1` | deepseek-chat, deepseek-reasoner | `MODELRY_API_KEY` |
 | [Atlara](https://atlara.ai) | `https://api.atlara.ai/v1` | DeepSeek-V4.1-Flash, GLM-5.3, qwen/qwen3.8-27b | `ATLARA_API_KEY` |
 | [airub](https://airub.ru) | `https://api.airub.ru/v1` | gpt-5.5, claude-sonnet-5-5, grok-4.7 | `AIRUB_API_KEY` |
+| [AICredits](https://aicredits.in) | `https://api.aicredits.in/v1` | anthropic/claude-sonnet-5.5, openai/gpt-6-luna, deepseek/deepseek-v4.1-flash | `AICREDITS_API_KEY` |
 
 ## Aggregators
 

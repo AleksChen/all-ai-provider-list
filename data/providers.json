@@ -12721,5 +12721,24 @@
     "env_variable": "AIRUB_API_KEY",
     "openai_compatible": true,
     "notes": "API gateway available from Russia: one API key for GPT, Claude, Gemini, Grok and other models; pay in roubles (card, SBP, bank transfer for companies). OpenAI-compatible Chat Completions, plus OpenAI Responses, Anthropic Messages and native Gemini endpoints. Docs (in Russian): https://airub.ru/docs"
+  },
+  {
+    "id": 738,
+    "name": "AICredits",
+    "slug": "aicredits",
+    "aliases": [
+      "aicredits.in"
+    ],
+    "category": "Gateway",
+    "website": "https://aicredits.in",
+    "api_base_url": "https://api.aicredits.in/v1",
+    "popular_models": [
+      "anthropic/claude-sonnet-5.5",
+      "openai/gpt-6-luna",
+      "deepseek/deepseek-v4.1-flash"
+    ],
+    "env_variable": "AICREDITS_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible gateway for developers in India: one key for Claude, GPT, Gemini, DeepSeek, GLM and Kimi models, prepaid in INR (UPI) with GST invoices"
   }
 ]
