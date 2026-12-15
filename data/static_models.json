@@ -10204,6 +10204,11 @@
       "deepseek/deepseek-v4-pro",
       "z-ai/glm-5.3",
       "moonshotai/kimi-k2.6"
+    ],
+    "yisamaapi": [
+      "gpt-6-sol",
+      "claude-opus-5-5",
+      "deepseek-v4-pro"
     ]
   }
 }

@@ -12757,5 +12757,24 @@
     ],
     "openai_compatible": true,
     "notes": "Hosted gateway with OpenAI-compatible (/v1) and Anthropic-compatible endpoints, one key for Claude, GPT, DeepSeek and Qwen models, pay as you go with some free models."
+  },
+  {
+    "id": 740,
+    "name": "YisamaAPI",
+    "slug": "yisamaapi",
+    "aliases": [
+      "Yisama"
+    ],
+    "category": "Gateway",
+    "website": "https://api.yisama.asia/",
+    "api_base_url": "https://api.yisama.asia/v1",
+    "popular_models": [
+      "gpt-6-sol",
+      "claude-opus-5-5",
+      "deepseek-v4-pro"
+    ],
+    "env_variable": "YISAMA_API_KEY",
+    "openai_compatible": true,
+    "notes": "Third-party gateway with model and group-based pricing and a separate daily token pool shared across users."
   }
 ]
