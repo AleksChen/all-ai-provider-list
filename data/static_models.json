@@ -9836,9 +9836,9 @@
     "notholy": [
       "notholy-specter",
       "notholy-pulse",
-      "notholy-vector",
-      "notholy-wisp",
-      "notholy-wraith"
+      "notholy-vector-1214",
+      "notholy-wraith",
+      "notholy-shade"
     ],
     "martllm": [
       "abliteration-ai/abliteration-abliterated-model-large-flash",

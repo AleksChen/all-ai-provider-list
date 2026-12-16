@@ -627,7 +627,7 @@ Hosted open-weight models — usually cheaper and faster.
 | [Wally](https://runanywhere.ai) | `https://inference.runanywhere.ai/v1` | minimax-m3, glm-5.3-fast, deepseek-v4.1-flash | `WALLY_API_KEY` |
 | [Watt Cloud](https://watt-cloud.com) | `https://api.watt-cloud.com/v1` | GLM-5.3, DeepSeek-V4.1-Flash-1017, GLM-5.1 | `WATT_API_KEY` |
 | [ZeroGPU](https://zerogpu.ai) | `https://api.zerogpu.ai/v1` | gpt-4.1-mini, qwen3-30b-a3b-fp8, llama-3.1-8b-instruct-fast | `ZEROGPU_API_KEY` |
-| [NotHoly](https://notholy.com) | `https://api.notholy.com/v1` | notholy-wisp, notholy-specter, notholy-pulse | `NOTHOLY_API_KEY` |
+| [NotHoly](https://notholy.com) | `https://api.notholy.com/v1` | notholy-vector-1214, notholy-specter, notholy-pulse | `NOTHOLY_API_KEY` |
 
 ## Cloud and enterprise
 

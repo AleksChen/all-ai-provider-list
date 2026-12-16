@@ -12485,11 +12485,11 @@
     "website": "https://notholy.com",
     "api_base_url": "https://api.notholy.com/v1",
     "popular_models": [
-      "notholy-wisp",
+      "notholy-vector-1214",
       "notholy-specter",
       "notholy-pulse",
-      "notholy-vector",
-      "notholy-wraith"
+      "notholy-wraith",
+      "notholy-shade"
     ],
     "env_variable": "NOTHOLY_API_KEY",
     "openai_compatible": true,
