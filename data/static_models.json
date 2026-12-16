@@ -10209,6 +10209,29 @@
       "gpt-6-sol",
       "claude-opus-5-5",
       "deepseek-v4-pro"
+    ],
+    "hopbase": [
+      "claude-fable-5-2",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5",
+      "claude-haiku-5-5",
+      "claude-sonnet-5",
+      "gpt-6.3-astra",
+      "gpt-6.2-astra",
+      "gpt-6.2-sol",
+      "gpt-6-sol",
+      "gpt-6-luna",
+      "deepseek-v4.1-flash",
+      "deepseek-v4.1-flash-1017",
+      "deepseek-v4-pro-202606",
+      "qwen4-max",
+      "qwen3.8-max",
+      "qwen3.8-flash",
+      "kimi-k3.1-pro",
+      "kimi-k3",
+      "glm-5.3-flash",
+      "doubao-seed-2-1-pro-260915",
+      "hy4"
     ]
   }
 }

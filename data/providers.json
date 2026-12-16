@@ -12776,5 +12776,25 @@
     "env_variable": "YISAMA_API_KEY",
     "openai_compatible": true,
     "notes": "Third-party gateway with model and group-based pricing and a separate daily token pool shared across users."
+  },
+  {
+    "id": 741,
+    "name": "HopBase",
+    "slug": "hopbase",
+    "aliases": [
+      "hop-base",
+      "hopbase-ai"
+    ],
+    "category": "Gateway",
+    "website": "https://hop-base.com",
+    "api_base_url": "https://api.hop-base.com/v1",
+    "popular_models": [
+      "claude-sonnet-5-5",
+      "gpt-6.2-sol",
+      "deepseek-v4.1-flash"
+    ],
+    "env_variable": "HOPBASE_API_KEY",
+    "openai_compatible": true,
+    "notes": "Enterprise AI gateway with OpenAI-compatible (/v1) and Anthropic-compatible (https://api.hop-base.com) endpoints, high-concurrency automatic failover, per-key quotas, and read-only MCP management (https://api.hop-base.com/mcp). Model availability is key-scoped via GET /v1/models. Docs: https://hop-base.com/en/docs"
   }
 ]
