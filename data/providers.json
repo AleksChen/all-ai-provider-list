@@ -12796,5 +12796,50 @@
     "env_variable": "HOPBASE_API_KEY",
     "openai_compatible": true,
     "notes": "Enterprise AI gateway with OpenAI-compatible (/v1) and Anthropic-compatible (https://api.hop-base.com) endpoints, high-concurrency automatic failover, per-key quotas, and read-only MCP management (https://api.hop-base.com/mcp). Model availability is key-scoped via GET /v1/models. Docs: https://hop-base.com/en/docs"
+  },
+  {
+    "id": 742,
+    "name": "321AI",
+    "slug": "321ai",
+    "category": "Aggregator",
+    "website": "https://321ai.cc",
+    "api_base_url": "https://321ai.cc/v1",
+    "popular_models": [
+      "gpt-6.1-sol",
+      "deepseek-v4.1-flash-1017"
+    ],
+    "env_variable": "AI321_API_KEY",
+    "openai_compatible": true,
+    "notes": "LLM API marketplace where multiple suppliers quote the same model; OpenAI-compatible and Anthropic Messages endpoints, failed requests are not billed per the public site."
+  },
+  {
+    "id": 743,
+    "name": "Aimyria",
+    "slug": "aimyria",
+    "category": "Aggregator",
+    "website": "https://aimyria.com",
+    "api_base_url": "https://aimyria.com/v1",
+    "popular_models": [
+      "deepseek-v4.1-flash",
+      "gpt-6-sol"
+    ],
+    "env_variable": "AIMYRIA_API_KEY",
+    "openai_compatible": true,
+    "notes": "Independent LLM API relay with OpenAI-compatible and Anthropic Messages endpoints; per-model multipliers are listed in the public catalog."
+  },
+  {
+    "id": 744,
+    "name": "PupAPI",
+    "slug": "pupapi",
+    "category": "Aggregator",
+    "website": "https://pupapi.com",
+    "api_base_url": "https://pupapi.com/api/v1",
+    "popular_models": [
+      "openai/gpt-5.4",
+      "deepseek-v4-flash"
+    ],
+    "env_variable": "PUPAPI_API_KEY",
+    "openai_compatible": true,
+    "notes": "LLM API aggregation service supporting OpenAI Chat Completions/Responses, Anthropic Messages and Google Gemini protocols, with integration guides for coding tools."
   }
 ]

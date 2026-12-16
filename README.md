@@ -1,6 +1,6 @@
 # All AI providers
 
-**741 providers** · 9,197 model IDs · API URLs, env vars, and model names in one place.
+**744 providers** · 9,203 model IDs · API URLs, env vars, and model names in one place.
 
 Always confirm endpoints against official docs. To add or correct a provider so the pull request can auto-merge, see [docs/contributing.md](docs/contributing.md) (coding agents: [AGENTS.md](AGENTS.md)). Updated 2026-12-16.
 
@@ -410,7 +410,7 @@ print(client.chat.completions.create(
 | [Inference platforms](#inference-platforms) | 108 |
 | [Cloud and enterprise](#cloud-and-enterprise) | 61 |
 | [Gateways and routers](#gateways-and-routers) | 222 |
-| [Aggregators](#aggregators) | 30 |
+| [Aggregators](#aggregators) | 33 |
 | [OAuth and IDE](#oauth-and-ide) | 22 |
 | [Public endpoints](#public-endpoints) | 10 |
 | [Search APIs](#search-apis) | 23 |
@@ -421,7 +421,7 @@ print(client.chat.completions.create(
 | [Specialized](#specialized) | 31 |
 | [Local and self-hosted](#local-and-self-hosted) | 43 |
 | Web cookie adapters (in data only) | 34 |
-| **Total** | **741** |
+| **Total** | **744** |
 
 Unofficial **web-cookie / browser-session** adapters (34) stay in `data/providers.json` so they do not clutter this page. List them with `python llm_lookup.py --category "Web Cookie"`.
 
@@ -962,6 +962,9 @@ Multi-vendor catalogs under one bill.
 | [11book](https://11book.ai/) | `https://api.11book.ai/v1` | claude-sonnet-5-5 | `BOOK_API_KEY` |
 | [Rubk](https://rubk.ai) | `https://rubk.ai/v1` | gpt-6.2-sol, gpt-6.2-astra, gemini-4-carbon | `RUBK_API_KEY` |
 | [水果 AI 中转站](https://www.cscxigua.com/) | `https://api.cscxigua.com/v1` | — | — |
+| [321AI](https://321ai.cc) | `https://321ai.cc/v1` | gpt-6.1-sol, deepseek-v4.1-flash-1017 | `AI321_API_KEY` |
+| [Aimyria](https://aimyria.com) | `https://aimyria.com/v1` | deepseek-v4.1-flash, gpt-6-sol | `AIMYRIA_API_KEY` |
+| [PupAPI](https://pupapi.com) | `https://pupapi.com/api/v1` | openai/gpt-5.4, deepseek-v4-flash | `PUPAPI_API_KEY` |
 
 ## OAuth and IDE
 
