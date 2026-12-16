@@ -1,6 +1,6 @@
 # All AI providers
 
-**744 providers** · 9,203 model IDs · API URLs, env vars, and model names in one place.
+**745 providers** · 9,206 model IDs · API URLs, env vars, and model names in one place.
 
 Always confirm endpoints against official docs. To add or correct a provider so the pull request can auto-merge, see [docs/contributing.md](docs/contributing.md) (coding agents: [AGENTS.md](AGENTS.md)). Updated 2026-12-16.
 
@@ -409,7 +409,7 @@ print(client.chat.completions.create(
 | [Frontier labs](#frontier-labs) | 82 |
 | [Inference platforms](#inference-platforms) | 108 |
 | [Cloud and enterprise](#cloud-and-enterprise) | 61 |
-| [Gateways and routers](#gateways-and-routers) | 222 |
+| [Gateways and routers](#gateways-and-routers) | 223 |
 | [Aggregators](#aggregators) | 33 |
 | [OAuth and IDE](#oauth-and-ide) | 22 |
 | [Public endpoints](#public-endpoints) | 10 |
@@ -421,7 +421,7 @@ print(client.chat.completions.create(
 | [Specialized](#specialized) | 31 |
 | [Local and self-hosted](#local-and-self-hosted) | 43 |
 | Web cookie adapters (in data only) | 34 |
-| **Total** | **744** |
+| **Total** | **745** |
 
 Unofficial **web-cookie / browser-session** adapters (34) stay in `data/providers.json` so they do not clutter this page. List them with `python llm_lookup.py --category "Web Cookie"`.
 
@@ -925,6 +925,7 @@ One key, many upstream providers.
 | [Vitrie](https://vitrie.com.tr) | `https://vitrie.com.tr/v1` | claude-sonnet-5.5, claude-opus-5.5, gpt-5.2 | — |
 | [YisamaAPI](https://api.yisama.asia/) | `https://api.yisama.asia/v1` | gpt-6-sol, claude-opus-5-5, deepseek-v4-pro | `YISAMA_API_KEY` |
 | [HopBase](https://hop-base.com) | `https://api.hop-base.com/v1` | claude-sonnet-5-5, gpt-6.2-sol, deepseek-v4.1-flash | `HOPBASE_API_KEY` |
+| [Tokenlane](https://tokenlane.de) | `https://api.tokenlane.de/v1` | tokenlane/allround, deepseek/deepseek-v4.1-flash, moonshotai/kimi-k3.1-pro | `TOKENLANE_API_KEY` |
 
 ## Aggregators
 
