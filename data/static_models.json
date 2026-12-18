@@ -10281,6 +10281,25 @@
       "zhipu/glm-5.3-abliterated",
       "zhipu/glm-5.3-flash",
       "zhipu/glm-5.3-uncensored"
+    ],
+    "nodehelix": [
+      "deepseek-v4.1-flash-economy",
+      "deepseek-v4.1-flash",
+      "deepseek-v4-pro",
+      "glm-5.4",
+      "glm-5.3-flash",
+      "glm-5.2",
+      "seed-2.1-turbo",
+      "seed-2.0-pro",
+      "seed-2.0-lite",
+      "seed-2.0-mini",
+      "seed-2.0-code",
+      "seedance-2.0-mini",
+      "seedance-2.5",
+      "seedream-5.5",
+      "seedream-5.0-pro",
+      "seedream-4.0",
+      "seedream-5.0-flash"
     ]
   }
 }
