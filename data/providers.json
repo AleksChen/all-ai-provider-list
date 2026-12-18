@@ -12905,5 +12905,21 @@
     ],
     "openai_compatible": true,
     "notes": "Hosted gateway with OpenAI-compatible chat completions and a public catalog showing supported endpoints and pricing groups for each model."
+  },
+  {
+    "id": 749,
+    "name": "DarkAPI",
+    "slug": "darkapi",
+    "category": "Gateway",
+    "website": "https://darkapi.ai",
+    "api_base_url": "https://api.darkapi.ai/v1",
+    "popular_models": [
+      "deepseek/deepseek-v4.1-flash",
+      "anthropic/claude-sonnet-5.5",
+      "google/gemini-4-neon"
+    ],
+    "env_variable": "DARKAPI_KEY",
+    "openai_compatible": true,
+    "notes": "Paid gateway for chat completions, embeddings and audio transcription. Keep the provider prefix in each model ID."
   }
 ]
