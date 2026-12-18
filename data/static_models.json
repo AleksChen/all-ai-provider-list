@@ -10244,6 +10244,12 @@
     "pupapi": [
       "openai/gpt-5.4",
       "deepseek-v4-flash"
+    ],
+    "cingsi-api": [
+      "deepseek-v4.1-flash",
+      "glm-5.4",
+      "glm-5.3",
+      "kimi-k3"
     ]
   }
 }
