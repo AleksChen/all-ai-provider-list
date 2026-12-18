@@ -1,6 +1,6 @@
 # All AI providers
 
-**749 providers** · 9,245 model IDs · API URLs, env vars, and model names in one place.
+**749 providers** · 9,243 model IDs · API URLs, env vars, and model names in one place.
 
 Always confirm endpoints against official docs. To add or correct a provider so the pull request can auto-merge, see [docs/contributing.md](docs/contributing.md) (coding agents: [AGENTS.md](AGENTS.md)). Updated 2026-12-18.
 
@@ -965,7 +965,7 @@ Multi-vendor catalogs under one bill.
 | [Mammouth AI](https://mammouth.ai) | `https://api.mammouth.ai/v1` | mammouth-recommended, gpt-6-luna, claude-sonnet-5-5 | `MAMMOUTH_API_KEY` |
 | [OhMyGPT](https://www.ohmygpt.com) | `https://api.ohmygpt.com/v1` | anthropic/claude-fable-5, anthropic/claude-fable-5-1, anthropic/claude-fable-5-2 | `OHMYGPT_API_KEY` |
 | [11book](https://11book.ai/) | `https://api.11book.ai/v1` | claude-sonnet-5-5 | `BOOK_API_KEY` |
-| [Rubk](https://rubk.ai) | `https://rubk.ai/v1` | gpt-6.2-sol, gpt-6.2-astra, gemini-4-carbon | `RUBK_API_KEY` |
+| [Rubk](https://rubk.ai) | `https://rubk.ai/v1` | gpt-6.3-astra, gemini-4-carbon | `RUBK_API_KEY` |
 | [水果 AI 中转站](https://www.cscxigua.com/) | `https://api.cscxigua.com/v1` | — | — |
 | [321AI](https://321ai.cc) | `https://321ai.cc/v1` | gpt-6.1-sol, deepseek-v4.1-flash-1017 | `AI321_API_KEY` |
 | [Aimyria](https://aimyria.com) | `https://aimyria.com/v1` | deepseek-v4.1-flash, gpt-6-sol | `AIMYRIA_API_KEY` |
