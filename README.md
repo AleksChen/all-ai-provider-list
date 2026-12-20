@@ -1,8 +1,8 @@
 # All AI providers
 
-**750 providers** · 9,259 model IDs · API URLs, env vars, and model names in one place.
+**751 providers** · 9,262 model IDs · API URLs, env vars, and model names in one place.
 
-Always confirm endpoints against official docs. To add or correct a provider so the pull request can auto-merge, see [docs/contributing.md](docs/contributing.md) (coding agents: [AGENTS.md](AGENTS.md)). Updated 2026-12-19.
+Always confirm endpoints against official docs. To add or correct a provider so the pull request can auto-merge, see [docs/contributing.md](docs/contributing.md) (coding agents: [AGENTS.md](AGENTS.md)). Updated 2026-12-20.
 
 **New:** use this catalog from any AI agent with the [MCP server](#mcp-server): `npx -y all-ai-provider-list-mcp`.
 
@@ -409,7 +409,7 @@ print(client.chat.completions.create(
 | [Frontier labs](#frontier-labs) | 82 |
 | [Inference platforms](#inference-platforms) | 108 |
 | [Cloud and enterprise](#cloud-and-enterprise) | 61 |
-| [Gateways and routers](#gateways-and-routers) | 228 |
+| [Gateways and routers](#gateways-and-routers) | 229 |
 | [Aggregators](#aggregators) | 33 |
 | [OAuth and IDE](#oauth-and-ide) | 22 |
 | [Public endpoints](#public-endpoints) | 10 |
@@ -421,7 +421,7 @@ print(client.chat.completions.create(
 | [Specialized](#specialized) | 31 |
 | [Local and self-hosted](#local-and-self-hosted) | 43 |
 | Web cookie adapters (in data only) | 34 |
-| **Total** | **750** |
+| **Total** | **751** |
 
 Unofficial **web-cookie / browser-session** adapters (34) stay in `data/providers.json` so they do not clutter this page. List them with `python llm_lookup.py --category "Web Cookie"`.
 
@@ -931,6 +931,7 @@ One key, many upstream providers.
 | [MixAI](https://imixai.xyz/) | `https://imixai.xyz/v1` | gpt-5.4, claude-sonnet-4-6, gemini-3.8-flash | — |
 | [DarkAPI](https://darkapi.ai) | `https://api.darkapi.ai/v1` | deepseek/deepseek-v4.1-flash, anthropic/claude-sonnet-5.5, google/gemini-4-neon | `DARKAPI_KEY` |
 | [NodeHelix](https://nodehelix.io) | `https://nodehelix.io/api/v1` | deepseek-v4.1-flash, deepseek-v4-pro, seedance-2.5 | — |
+| [Outrun AI](https://outrun.to) | `https://api.outrun.to/v1` | gpt-6-astra, claude-sonnet-5, gemini-3.8-flash | `OUTRUN_API_KEY` |
 
 ## Aggregators
 
